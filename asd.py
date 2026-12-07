@@ -3,13 +3,14 @@ fortsett = True
 resultater = []
 tall1 = True
 beholde = False
-
+[-1] = resultater2
 
 
 while (fortsett):
     tegn = input("kalkulator: hvilken funksjon vill du bruke? +,-,*,/,%: ")
-    if beholde:
-        tall1 = resultater[-1]
+    if beholde == True:
+        tall1 = resultater2
+
     else:
         tall1 = float(input("skriv inn det førte tallet: "))
     tall2 = float(input("skriv inn det andre tallet: "))
@@ -44,12 +45,21 @@ while (fortsett):
     spørre2 = input("slette log: ")
     if spørre2 =="ja":
         resultater = []
+    if spørre2 == "ja":
+        spørre2 = True
 
-
-    fortsette = input("Vill du forsette/prøve igjen?: ") 
+    fortsette = input("Vill du forsette/prøve igjen?: ")
     if fortsette == "nei":
         fortsett = False
         break
-    beholde = input("bruke forrige resultat?: ")
-    if beholde == "ja":
+   
+    
+    svar = str(input("bruke forrige resultat?: "))
+    if svar == "ja":
         beholde = True
+    elif svar == "nei":
+        beholde = False
+
+
+    
+

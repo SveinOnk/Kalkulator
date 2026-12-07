@@ -1,10 +1,10 @@
 
 
-def addere(tallen,tall2):
+def kalkulator(tallen,tall2):
     """
     hjelpefunksjon for å addere
     """
-    return tallen+tall2
+    return tallen + tall2
 
 resultat = addere(4,7)
 
